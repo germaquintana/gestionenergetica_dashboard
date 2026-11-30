@@ -1,4 +1,6 @@
-# Dashboard de Gestión Energética Municipal · Recoleta
+# Dashboard de Gestión Energética Municipal · Recoleta 
+
+**[Observatorio integrado de información ambiental V0.1](ambiental/index.html)** — [URL prevista en GitHub Pages](https://germaquintana.github.io/gestionenergetica_dashboard/ambiental/). Vista de ocho dominios, detalle de indicadores, búsqueda, filtros y CSV; únicamente agregados previamente públicos. Despliegue por comprobar.
 
 **Versión pública inicial 0.1 | Corte 05-11-2026 | Exploratoria, no oficial.** Sitio estático construido siguiendo la **estructura de información** de la plataforma [Gestiona Energía, Ministerio de Energía](https://gestionaenergia.minenergia.cl/). **No sustituye ni sincroniza** la plataforma institucional ni acredita cumplimiento de la Ley 21.305.
 
